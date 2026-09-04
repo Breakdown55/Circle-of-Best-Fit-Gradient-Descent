@@ -91,7 +91,7 @@ Lastly,
 
 $$\frac{∂L}{∂r}=-2\sum_{i=1}^{n}\left(\sqrt{\left(x_{i}+a\right)^{2}+\left(y_{i}+b\right)^{2}}-r\right)$$
 
-Now, we've assembled $∇L$. Note that we do not need the coefficients $2$ or $-2$, as constants are irrelvant for the direction we must update A, B, and R.
+Now, we've assembled $∇L$. Note that we do not need the coefficients $2$ or $-2$, as constants are irrelevant for the direction we must update A, B, and R.
 
 
 ## Updating Parameters Using Our Gradient Vector
@@ -114,10 +114,10 @@ $$r \leftarrow r - \eta \frac{\partial L}{\partial r}$$
 These three updates are applied until we've reached approximately the minimum loss, or until `MAX_ITERATIONS` times, set to `100 000` by default.
 
 
-We can approximate when we've reached the minimum loss by checking if the change in loss between the current and previous iteration is negligable. In other words, if:
+We can approximate when we've reached the minimum loss by checking if the change in loss between the current and previous iteration is negligible. In other words, if:
 ```
-|loss - previous_loss| < EPSILSON
+|loss - previous_loss| < EPSILON
 ```
-Where `EPSILSON` is defined as 1e-9.
+Where `EPSILON` is defined as 1e-9.
 
 Coding time...
